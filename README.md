@@ -1,6 +1,6 @@
 ## Hi, I'm Aniket 👋
 
-MCA Student interested in Data Analyst. I build Dashboard with <b>Python, SQL ,PowerBI <b> Currently working on projects that solve real-world problems
+MCA Student interested in Data Analyst. I build Dashboard with <b>Python, SQL ,PowerBI </b> Currently working on projects that solve real-world problems
 
 <!--
 **aniketdhote0/aniketdhote0** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
